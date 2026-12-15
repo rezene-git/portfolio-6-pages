@@ -9,26 +9,98 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
-<header><div class="container"><nav>
-  <a href="index.html" class="portfolio">Portfo<span>lio.</span></a>
-  <input type="checkbox" id="nav-switch">
-  <label for="nav-switch" class="nav-btn" aria-label="Toggle navigation"><i class="fas fa-bars"></i></label>
-  <ul>
-    <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="skills.html">Skills</a></li><li><a href="certificates.html" class="active">Certificates</a></li><li><a href="hobbies.html">Hobbies</a></li><li><a href="contact.html">Contact</a></li>
-  </ul>
-</nav></div></header>
-<main class="container">
 
+<header>
+  <div class="container">
+    <nav>
+      <a href="index.html" class="portfolio">Portfo<span>lio.</span></a>
+      <input type="checkbox" id="nav-switch">
+      <label for="nav-switch" class="nav-btn" aria-label="Toggle navigation">
+        <i class="fas fa-bars"></i>
+      </label>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="certificates.html" class="active">Certificates</a></li>
+        <li><a href="hobbies.html">Hobbies</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
 <section id="certificates" class="page-section">
+
   <h3 class="sec-title">My <span>Certificates</span></h3>
+
   <div class="cert-grid">
-    <div class="cert-card"><div class="cert-img-container"><img src="wabicertificate.jpg" alt="WabiSkills Certificate"></div><div class="cert-info"><h4>Full-Stack Web Development</h4></div></div>
-    <div class="cert-card"><div class="cert-img-container"><img src="udacitycertificate.jpg" alt="Udacity Certificate"></div><div class="cert-info"><h4>Programming Fundamentals</h4></div></div>
-    <div class="cert-card"><div class="cert-img-container"><img src="ayresecertificate.jpg" alt="Ayrese Certificate"></div><div class="cert-info"><h4>6-skills Tech Accelerator Program</h4></div></div>
+
+    <div class="cert-card">
+      <a href="#certificate1" class="cert-img-container">
+        <img src="wabicertificate.jpg" alt="WabiSkills Certificate">
+      </a>
+      <div class="cert-info">
+        <h4>Full-Stack Web Development</h4>
+      </div>
+    </div>
+
+    <div class="cert-card">
+      <a href="#certificate2" class="cert-img-container">
+        <img src="udacitycertificate.jpg" alt="Udacity Certificate">
+      </a>
+      <div class="cert-info">
+        <h4>Programming Fundamentals</h4>
+      </div>
+    </div>
+
+    <div class="cert-card">
+      <a href="#certificate3" class="cert-img-container">
+        <img src="ayresecertificate.jpg" alt="Ayrese Certificate">
+      </a>
+      <div class="cert-info">
+        <h4>6-skills Tech Accelerator Program</h4>
+      </div>
+    </div>
+
   </div>
 </section>
-
 </main>
-<footer class="site-footer"><p>&copy; 2026 Rezene Gereziher. All rights reserved.</p></footer>
+
+<!-- Certificate 1 Preview -->
+<div id="certificate1" class="lightbox">
+  <a href="#" class="lightbox-backdrop" aria-label="Close preview"></a>
+  <div class="lightbox-content">
+    <a href="#" class="lightbox-close" aria-label="Close">&times;</a>
+    <img src="wabicertificate.jpg" alt="Full-Stack Web Development Certificate">
+    <p>Full-Stack Web Development Certificate</p>
+  </div>
+</div>
+
+<!-- Certificate 2 Preview -->
+<div id="certificate2" class="lightbox">
+  <a href="#" class="lightbox-backdrop" aria-label="Close preview"></a>
+  <div class="lightbox-content">
+    <a href="#" class="lightbox-close" aria-label="Close">&times;</a>
+    <img src="udacitycertificate.jpg" alt="Programming Fundamentals Certificate">
+    <p>Programming Fundamentals Certificate</p>
+  </div>
+</div>
+
+<!-- Certificate 3 Preview -->
+<div id="certificate3" class="lightbox">
+  <a href="#" class="lightbox-backdrop" aria-label="Close preview"></a>
+  <div class="lightbox-content">
+    <a href="#" class="lightbox-close" aria-label="Close">&times;</a>
+    <img src="ayresecertificate.jpg" alt="6-skills Tech Accelerator Certificate">
+    <p>6-skills Tech Accelerator Program Certificate</p>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <p>&copy; 2026 Rezene Gereziher. All rights reserved.</p>
+</footer>
+
 </body>
 </html>
