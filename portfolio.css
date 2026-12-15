@@ -60,5 +60,24 @@ nav ul li a:hover:after,nav ul li a.active:after{width:100%}
 .contact-btn:hover{transform:translateY(-3px);box-shadow:0 10px 20px rgba(0,242,254,.3)}
 .hero-btn{margin-top:30px}
 .site-footer{text-align:center;color:rgb(139,148,158);padding:22px 15px;font-size:14px}
+
+.student-info {
+    background-color: #21160f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+.student-info h3 {
+    color: #d69a35;
+    margin-bottom: 15px;
+}
+
+.student-info p {
+    margin: 8px 0;
+    font-size: 15px;
+}
+
 @media(max-width:900px){.hero-container{flex-direction:column-reverse;text-align:center;gap:40px}.sm{justify-content:center}.circle{width:260px;height:260px}.hero-content h2{font-size:45px}}
 @media(max-width:768px){.nav-btn{display:block}nav ul{display:flex;flex-direction:column;align-items:center;position:absolute;top:100%;left:0;width:100%;background:rgb(22,27,34);padding:20px 0;gap:20px;border-bottom:1px solid rgb(48,54,61);border-top:1px solid rgba(255,255,255,.05);box-shadow:0 10px 20px rgba(0,0,0,.5);opacity:0;visibility:hidden;transform:translateY(-10px);transition:all .3s ease}#nav-switch:checked~ul{opacity:1;visibility:visible;transform:translateY(0)}.sec-title{font-size:32px}.about-card{padding:28px 22px}.contact-card{padding:30px 20px}}
